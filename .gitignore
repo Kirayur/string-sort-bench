@@ -1,0 +1,6 @@
+bench
+*.o
+*.dSYM/
+__pycache__/
+*.pyc
+.DS_Store
